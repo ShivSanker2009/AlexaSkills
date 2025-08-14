@@ -1,0 +1,20 @@
+{
+  "session": {
+    "new": true,
+    "sessionId": "amzn1.echo-api.session.[unique-value-here]",
+    "application": {
+      "applicationId": "amzn1.ask.skill.[amzn1.ask.skill.e8ca948b-8acf-47e7-860a-aa2ae9aa39e4]"
+    },
+    "attributes": {},
+    "user": {
+      "userId": "amzn1.ask.account.[unique-value-here]"
+    }
+  },
+  "request": {
+    "type": "LaunchRequest",
+    "requestId": "amzn1.echo-api.request.[unique-value-here]",
+    "timestamp": "2016-10-27T18:21:44Z",
+    "locale": "en-US"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,5 @@
+requests
+aws-lambda-powertools[tracer]
+ask-sdk-core
+ask-sdk-model
+ask-sdk-webservice-support
